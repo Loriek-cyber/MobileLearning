@@ -1,0 +1,37 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+cmake-build-debug/
+
+# Build artifacts
+**/build/
+*.apk
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Project specific
+**/google-services.json
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Keep folders but ignore contents if needed
+# !.gitkeep
+
+# Unit test reports
+**/build/reports/
+**/build/test-results/
+
+# Log files
+*.log
+
+# Android Profiler
+*.hprof
